@@ -8,19 +8,19 @@
     "data_consulta": "2026-12-30"
   },
   {
+    "titulo": "Assistente Administrativo – Remunerações e Dados Individuais (M/F)",
+    "entidade": "Infraestruturas de Portugal",
+    "distrito": "Nacional / Vários",
+    "local": "Assistente Administrativo – Remunerações e Dados Individuais (M/F)",
+    "url": "https://recrutamento.infraestruturasdeportugal.pt/jobs/assistente-administrativo-remuneracoes-e-dados-m-f",
+    "data_consulta": "2026-12-30"
+  },
+  {
     "titulo": "Especialista de Redes IP e MPLS (M/F) - ALMADA",
     "entidade": "Infraestruturas de Portugal",
     "distrito": "Setúbal",
     "local": "Especialista de Redes IP e MPLS (M/F) - ALMADA",
     "url": "https://recrutamento.infraestruturasdeportugal.pt/jobs/especialista-de-redes-ip-e-mpls-m-f-almada",
-    "data_consulta": "2026-12-30"
-  },
-  {
-    "titulo": "Trainee Cadastro Geométrico (M/F) - LISBOA",
-    "entidade": "Infraestruturas de Portugal",
-    "distrito": "Lisboa",
-    "local": "Trainee Cadastro Geométrico (M/F) - LISBOA",
-    "url": "https://recrutamento.infraestruturasdeportugal.pt/jobs/trainee-cadastro-geometrico-m-f-lisboa",
     "data_consulta": "2026-12-30"
   },
   {
@@ -173,14 +173,6 @@
     "distrito": "Lisboa",
     "local": "Encarregado de Infraestruturas - Baixa Tensão (M/F) - LISBOA",
     "url": "https://recrutamento.infraestruturasdeportugal.pt/jobs/encarregado-de-infraestruturas-baixa-tensao-m-f-lisboa",
-    "data_consulta": "2026-12-30"
-  },
-  {
-    "titulo": "Técnico de Assessoria Financeira (M/F)- Almada",
-    "entidade": "Infraestruturas de Portugal",
-    "distrito": "Setúbal",
-    "local": "Técnico de Assessoria Financeira (M/F)- Almada",
-    "url": "https://recrutamento.infraestruturasdeportugal.pt/jobs/tecnico-de-assessoria-financeira-m-f-almada",
     "data_consulta": "2026-12-30"
   },
   {
@@ -432,14 +424,6 @@
     "data_consulta": "2026-12-30"
   },
   {
-    "titulo": "Técnico Superior - Assessoria de Gestão (M/F) - FARO",
-    "entidade": "Infraestruturas de Portugal",
-    "distrito": "Faro",
-    "local": "Técnico Superior - Assessoria de Gestão (M/F) - FARO",
-    "url": "https://recrutamento.infraestruturasdeportugal.pt/jobs/tecnico-superior-assessoria-de-gestao-m-f-faro",
-    "data_consulta": "2026-12-30"
-  },
-  {
     "titulo": "Engenheiro Projetista de Geotecnia e Terraplenagens (M/F) - PORTUGAL CONTINENTAL",
     "entidade": "Infraestruturas de Portugal",
     "distrito": "Nacional / Vários",
@@ -461,22 +445,6 @@
     "distrito": "Lisboa",
     "local": "Engenheiro Projetista Pavimentação Rodoviária (M/F) - ALMADA / LISBOA",
     "url": "https://recrutamento.infraestruturasdeportugal.pt/jobs/engenheiro-projetista-pavimentacao-rodoviaria-m-f-almada",
-    "data_consulta": "2026-12-30"
-  },
-  {
-    "titulo": "Técnico Superior - Contratação (M/F) - ALMADA / LISBOA",
-    "entidade": "Infraestruturas de Portugal",
-    "distrito": "Setúbal",
-    "local": "Técnico Superior - Contratação (M/F) - ALMADA / LISBOA",
-    "url": "https://recrutamento.infraestruturasdeportugal.pt/jobs/tecnico-superior-contratacao-m-f-almada-11175b41-0e87-4af5-a992-fa7bd171c1e6",
-    "data_consulta": "2026-12-30"
-  },
-  {
-    "titulo": "Técnico Superior - Contratação (M/F) - ALMADA / LISBOA",
-    "entidade": "Infraestruturas de Portugal",
-    "distrito": "Lisboa",
-    "local": "Técnico Superior - Contratação (M/F) - ALMADA / LISBOA",
-    "url": "https://recrutamento.infraestruturasdeportugal.pt/jobs/tecnico-superior-contratacao-m-f-almada-11175b41-0e87-4af5-a992-fa7bd171c1e6",
     "data_consulta": "2026-12-30"
   },
   {
@@ -1320,6 +1288,26 @@
     "data_consulta": "2026-12-30"
   },
   {
+    "titulo": "Técnico/a Superior de Operação",
+    "entidade": "Águas do Algarve (Grupo Águas de Portugal)",
+    "distrito": "Faro",
+    "local": "ETAR de Faro/Olhão",
+    "url": "https://www.aguasdoalgarve.pt/noticias/estamos-recrutar-tecnicoa-operativoa-de-operacao",
+    "prazo_candidatura": "13/01/27",
+    "data_limite_candidatura": "2027-01-13",
+    "data_consulta": "2026-12-30"
+  },
+  {
+    "titulo": "Técnico Superior de Sistemas e Tecnologias de Informação (M/F)",
+    "entidade": "Águas do Algarve (Grupo Águas de Portugal)",
+    "distrito": "Faro",
+    "local": "ETAR Faro Noroeste",
+    "url": "https://www.aguasdoalgarve.pt/noticias/estamos-recrutar-tecnico-superior-de-sistemas-e-tecnologias-de-informacao-mf",
+    "prazo_candidatura": "13/01/27",
+    "data_limite_candidatura": "2027-01-13",
+    "data_consulta": "2026-12-30"
+  },
+  {
     "titulo": "Técnico/a Superior – Apoio Jurídico",
     "entidade": "Águas do Algarve (Grupo Águas de Portugal)",
     "distrito": "Faro",
@@ -1335,6 +1323,16 @@
     "distrito": "Faro",
     "local": "ETAR Faro Noroeste",
     "url": "https://www.aguasdoalgarve.pt/noticias/estamos-recrutar-tecnico-superior-responsavel-de-area-de-sistemas-de-informacao-mf",
+    "prazo_candidatura": "06/01/27",
+    "data_limite_candidatura": "2027-01-06",
+    "data_consulta": "2026-12-30"
+  },
+  {
+    "titulo": "Técnico/a Superior de Operação",
+    "entidade": "Águas do Algarve (Grupo Águas de Portugal)",
+    "distrito": "Faro",
+    "local": "Entre ETAR de Faro Noroeste e ETAR de Almargem",
+    "url": "https://www.aguasdoalgarve.pt/noticias/estamos-recrutar-tecnicoa-superior-de-operacao-mf",
     "prazo_candidatura": "06/01/27",
     "data_limite_candidatura": "2027-01-06",
     "data_consulta": "2026-12-30"
